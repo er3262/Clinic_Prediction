@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Clinic No-Show Prediction
 
 A decision tree classification model that predicts patient no shows to determine which appointment slots a medical clinic should overbook and to evaluate the financial impact compared to its current scheduling policy.
@@ -111,3 +112,6 @@ The script reproduces the data split, model training, evaluation metrics, appoin
 ### Financial Comparison
 
 ![Financial Comparison](outputs/financial_comparison.png)
+=======
+
+>>>>>>> 96e8e5adb4df34c1952085fbf611bdd366ab693c
